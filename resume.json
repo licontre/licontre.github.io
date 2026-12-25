@@ -1,0 +1,33 @@
+{
+ "name":"Jose María Carralero Martín","role":"Software QA Developer","location":"Málaga, Spain",
+ "stages":[
+ {"name":"Personal Information","branches":[{"name":"Profile","steps":[
+  {"title":"About me","cmd":"whoami","out":["Automation engineer in software quality assurance","Experience in test automation, functional testing, test data management and airline-domain analysis"]},
+  {"title":"Contact","cmd":"cat contact.txt","out":["jmcarralerom@gmail.com","https://es.linkedin.com/in/jose-maria-carralero-martin-200099173","https://github.com/licontre"]}]}]},
+ {"name":"Tools","branches":[
+  {"name":"Testing","steps":[{"title":"Test automation","cmd":"mvn verify","out":["Java, JUnit 5, TestNG, Selenium, Serenity","SoapUI and Postman for REST and SOAP APIs"]}]},
+  {"name":"DevOps","steps":[{"title":"CI/CD and operations","cmd":"ansible-playbook tools.yml","out":["Jenkins, Groovy, Git, Docker, Ansible","Linux, Bash, AWS, Kibana","Jira, ServiceNow"]}]}]},
+ {"name":"Education","branches":[{"name":"Studies","steps":[
+  {"title":"San Estanislao de Kostka","date":"2009 – 2011","cmd":"git checkout school","out":["Science programme"]},
+  {"title":"University of Málaga: Industrial Engineering studies","date":"2012 – 2015","cmd":"git checkout industrial","out":["Industrial Engineering"]},
+  {"title":"University of Málaga: BSc Computer Science","date":"2015 – 2019","cmd":"git checkout cs","out":["Bachelor of Science in Computer Science"]}]}]},
+ {"name":"Work Experience","branches":[{"name":"Career","steps":[
+  {"title":"Software QA Developer, Vodafone","date":"Jan 2023 – Present","current":true,"cmd":"deploy vodafone --field iot","out":["Plan and organise sprint tasks in IoT within Agile SAFe","Refactor tests to reduce code redundancy and introduce new frameworks","Lead the creation of task-automation tools that boost team efficiency"]},
+  {"title":"Software QA Developer, Adidas","date":"Jun 2022 – Dec 2022","cmd":"mvn test -Dproduct=adidas","out":["Automated product APIs with Serenity and Java","Worked with AWS, FTP, XML messaging, SAP and e-commerce services","Built a Swagger response validator for a third-party service"]},
+  {"title":"Automation Tester, Accenture (Amadeus)","date":"Mar 2021 – Jun 2022","cmd":"newman run payments","out":["Validated and reviewed code and documentation in the Payment team (SAFe)","Maintained HP-ALM test sets and reported deliveries and bugs","Built a tool that automated a manual payment flow on an external site"]},
+  {"title":"Integration and BI, TCS (Roche)","date":"May 2020 – Mar 2021","cmd":"systemctl status support","out":["Provided 24/7 incident support using ServiceNow","Worked with webMethods, TIBCO, Cloudera, Tableau and Informatica PowerCenter","Managed Linux permissions, processes and cluster resources"]},
+  {"title":"QA Tester, TCS (Iberia)","date":"Oct 2019 – May 2020","cmd":"./regression.sh","out":["Automated build and deployment lifecycle and ran statistical analysis","Performed manual and regression testing, addressing false positives and missed bugs","Supported third-party companies and helped plan test strategy"]},
+  {"title":"QA Tester Intern, Ericsson (Málaga)","date":"Apr 2019 – Sep 2019","cmd":"git init career","out":["Started in software development with .NET and Linux tooling, during the Computer Science degree"]}]}]},
+ {"name":"Awards & Certifications","branches":[
+  {"name":"Certifications","steps":[
+   {"title":"ISTQB Certified Tester Foundation Level v4.0","cmd":"verify ctfl","out":["https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/"]},
+   {"title":"AWS Solutions Architect Associate","date":"2020","cmd":"aws sts get-caller-identity","out":["assets/doc/aws.pdf"]},
+   {"title":"The Complete dbt Bootcamp","cmd":"dbt run","out":["assets/doc/dbt.pdf"]},
+   {"title":"Tableau Training for Data Science","cmd":"open tableau","out":["assets/doc/tableau.pdf"]}]},
+  {"name":"Awards","steps":[{"title":"Honours and recognition","cmd":"cat awards.log","out":["Intelligent Systems II, with honours","Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)"]}]}]},
+ {"name":"Projects","branches":[{"name":"GitHub","steps":[
+  {"title":"licoScripts","cmd":"git clone licoScripts","out":["https://github.com/licontre/licoScripts"]},
+  {"title":"getDiskInfoXlsx","cmd":"git clone getDiskInfoXlsx","out":["https://github.com/licontre/getDiskInfoXlsx"]},
+  {"title":"GrupoScout","cmd":"git clone GrupoScout","out":["https://github.com/licontre/GrupoScout"]}]}]},
+ {"name":"Hobbies","branches":[{"name":"Off duty","steps":[{"title":"Outside work","cmd":"uptime","out":["Basketball, playing in a street league","Outdoors with friends and my dog, and Málaga's beaches","Tech blogs and side coding"]}]}]}
+ ]}
