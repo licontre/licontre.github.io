@@ -2,7 +2,7 @@
 
 A static resume website styled after the Jenkins Blue Ocean pipeline view, hosted on GitHub Pages at https://licontre.github.io/.
 
-All resume content lives in `resume.json`. A Node.js script turns it into plain HTML and CSS. There is no server, framework or external dependency.
+All resume content lives in `resume.json`. JavaScript reads it on each page load and builds the page. There is no build step, framework or external dependency.
 
 ## Features
 
@@ -14,34 +14,22 @@ All resume content lives in `resume.json`. A Node.js script turns it into plain 
 
 ## Files
 
-| File | Purpose | Edit by hand? |
-|---|---|---|
-| `resume.json` | All resume content | Yes |
-| `generate.js` | Builds the HTML and CSS; holds the styles | Yes |
-| `app.js` | Tabs, stage selection, connectors, PDF button | Yes |
-| `index.html` | Generated page | No, it is overwritten |
-| `style.css` | Generated styles | No, it is overwritten |
-| `assets/` | Certificates and other linked files | Yes |
+| File | Purpose |
+|---|---|
+| `resume.json` | All resume content. This is the only file you need to edit |
+| `index.html` | Page shell |
+| `app.js` | Reads the JSON and renders the page |
+| `style.css` | Styles |
+| `assets/` | Certificates and other linked files |
 
-## Usage
+## Make your own
 
-You need [Node.js](https://nodejs.org/) to run the generator. No `npm install` is required.
+1. Fork this repository. For an address like `https://<user>.github.io/`, name it `<user>.github.io`.
+2. In **Settings → Pages**, choose **Deploy from a branch**, then your main branch and `/ (root)`.
+3. Replace `resume.json` and the files in `assets/` with your own.
+4. Commit and push, wait for Pages to publish, then reload the URL.
 
-```bash
-node generate.js      # reads resume.json, writes index.html and style.css
-open index.html       # preview on macOS
-```
-
-## Publishing
-
-```bash
-node generate.js
-git add -A
-git commit -m "Update resume"
-git push
-```
-
-GitHub Pages serves the committed files, so always run the generator **before** committing.
+To preview locally, run `python3 -m http.server 8000` and open http://localhost:8000. Opening `index.html` directly does not work, because browsers block reading the JSON from disk.
 
 ## `resume.json` reference
 
@@ -95,7 +83,7 @@ The structure is **stages → branches → steps**.
 - **New job:** add a step at the top of the Work Experience steps, and move `"current": true` to it.
 - **Parallel path:** add another object to a stage's `branches`.
 - **New stage:** add an object to `stages`.
-- **Styling:** edit the CSS block at the end of `generate.js`.
+- **Styling:** edit `style.css`.
 
 ## PDF export
 
@@ -103,8 +91,8 @@ Click **Artifacts (PDF)** and choose "Save as PDF". The print layout uses the Te
 
 ## Troubleshooting
 
-- **Changes don't show:** run `node generate.js`, then reload. Online, wait a minute or two and force-refresh.
-- **The generator fails with a JSON error:** look for a missing or trailing comma, or an unescaped double quote.
+- **Changes don't show:** wait a minute or two for Pages to publish, then force-refresh.
+- **"Could not load resume.json":** check for a missing or trailing comma, or an unescaped double quote. Locally, use the preview server.
 - **Certificate links are broken:** check that the file exists under `assets/` with the same name.
 
 ## Privacy

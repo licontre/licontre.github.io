@@ -1,123 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jose María Carralero Martín | Software QA Developer</title><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="id"><span class="ok" aria-label="Passing">✓</span><h1>Jose María Carralero Martín</h1></div>
-<dl><div><dt>Branch</dt><dd>main</dd></div><div><dt>Commit</dt><dd>local</dd></div><div><dt>Role</dt><dd>Software QA Developer</dd></div><div><dt>Location</dt><dd>Málaga, Spain</dd></div></dl>
+<title>Resume</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="id"><span class="ok" aria-label="Passing">✓</span><h1 id="name"></h1></div>
+<dl id="meta"></dl>
 <nav><a href="#pipeline">Pipeline</a><a href="#text">Text Mode</a><a href="#jenkinsfile">Jenkinsfile</a><button id="pdf">Artifacts (PDF)</button></nav></header>
 <main>
 <div id="pipeline" class="view"><div class="scroll"><div id="graph"><svg aria-hidden="true"></svg></div></div><div id="console" aria-live="polite"></div></div>
-<article id="text" class="view"><div class="print-head"><h1>Jose María Carralero Martín</h1><p>Software QA Developer, Málaga, Spain</p></div><section><h2>Personal Information</h2><h3>About me</h3><ul><li>Automation engineer in software quality assurance</li><li>Experience in test automation, functional testing, test data management and airline-domain analysis</li></ul><h3>Contact</h3><ul><li><a href="mailto:jmcarralerom@gmail.com">jmcarralerom@gmail.com</a></li><li><a href="https://es.linkedin.com/in/jose-maria-carralero-martin-200099173">https://es.linkedin.com/in/jose-maria-carralero-martin-200099173</a></li><li><a href="https://github.com/licontre">https://github.com/licontre</a></li></ul></section><section><h2>Tools</h2><h3>Test automation</h3><ul><li>Java, JUnit 5, TestNG, Selenium, Serenity</li><li>SoapUI and Postman for REST and SOAP APIs</li></ul><h3>CI/CD and operations</h3><ul><li>Jenkins, Groovy, Git, Docker, Ansible</li><li>Linux, Bash, AWS, Kibana</li><li>Jira, ServiceNow</li></ul></section><section><h2>Education</h2><h3>San Estanislao de Kostka <span>2009 – 2011</span></h3><ul><li>Science programme</li></ul><h3>University of Málaga: Industrial Engineering studies <span>2012 – 2015</span></h3><ul><li>Industrial Engineering</li></ul><h3>University of Málaga: BSc Computer Science <span>2015 – 2019</span></h3><ul><li>Bachelor of Science in Computer Science</li></ul></section><section><h2>Work Experience</h2><h3>Software QA Developer, Vodafone <span>Jan 2023 – Present</span></h3><ul><li>Plan and organise sprint tasks in IoT within Agile SAFe</li><li>Refactor tests to reduce code redundancy and introduce new frameworks</li><li>Lead the creation of task-automation tools that boost team efficiency</li></ul><h3>Software QA Developer, Adidas <span>Jun 2022 – Dec 2022</span></h3><ul><li>Automated product APIs with Serenity and Java</li><li>Worked with AWS, FTP, XML messaging, SAP and e-commerce services</li><li>Built a Swagger response validator for a third-party service</li></ul><h3>Automation Tester, Accenture (Amadeus) <span>Mar 2021 – Jun 2022</span></h3><ul><li>Validated and reviewed code and documentation in the Payment team (SAFe)</li><li>Maintained HP-ALM test sets and reported deliveries and bugs</li><li>Built a tool that automated a manual payment flow on an external site</li></ul><h3>Integration and BI, TCS (Roche) <span>May 2020 – Mar 2021</span></h3><ul><li>Provided 24/7 incident support using ServiceNow</li><li>Worked with webMethods, TIBCO, Cloudera, Tableau and Informatica PowerCenter</li><li>Managed Linux permissions, processes and cluster resources</li></ul><h3>QA Tester, TCS (Iberia) <span>Oct 2019 – May 2020</span></h3><ul><li>Automated build and deployment lifecycle and ran statistical analysis</li><li>Performed manual and regression testing, addressing false positives and missed bugs</li><li>Supported third-party companies and helped plan test strategy</li></ul><h3>QA Tester Intern, Ericsson (Málaga) <span>Apr 2019 – Sep 2019</span></h3><ul><li>Started in software development with .NET and Linux tooling, during the Computer Science degree</li></ul></section><section><h2>Awards &amp; Certifications</h2><h3>ISTQB Certified Tester Foundation Level v4.0</h3><ul><li><a href="https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/">https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/</a></li></ul><h3>AWS Solutions Architect Associate <span>2020</span></h3><ul><li><a href="assets/doc/aws.pdf">assets/doc/aws.pdf</a></li></ul><h3>The Complete dbt Bootcamp</h3><ul><li><a href="assets/doc/dbt.pdf">assets/doc/dbt.pdf</a></li></ul><h3>Tableau Training for Data Science</h3><ul><li><a href="assets/doc/tableau.pdf">assets/doc/tableau.pdf</a></li></ul><h3>Honours and recognition</h3><ul><li>Intelligent Systems II, with honours</li><li>Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)</li></ul></section><section><h2>Projects</h2><h3>licoScripts</h3><ul><li><a href="https://github.com/licontre/licoScripts">https://github.com/licontre/licoScripts</a></li></ul><h3>getDiskInfoXlsx</h3><ul><li><a href="https://github.com/licontre/getDiskInfoXlsx">https://github.com/licontre/getDiskInfoXlsx</a></li></ul><h3>GrupoScout</h3><ul><li><a href="https://github.com/licontre/GrupoScout">https://github.com/licontre/GrupoScout</a></li></ul></section><section><h2>Hobbies</h2><h3>Outside work</h3><ul><li>Basketball, playing in a street league</li><li>Outdoors with friends and my dog, and Málaga's beaches</li><li>Tech blogs and side coding</li></ul></section></article>
-<pre id="jenkinsfile" class="view"><code><em>pipeline</em> {
-  <em>agent</em> <em>any</em>
-  <em>stages</em> {
-    <em>stage</em>(<b>'Personal Information'</b>) {
-      <em>steps</em> {
-<i>        // About me</i>
-        <em>echo</em> <b>'Automation engineer in software quality assurance'</b>
-        <em>echo</em> <b>'Experience in test automation, functional testing, test data management and airline-domain analysis'</b>
-<i>        // Contact</i>
-        <em>echo</em> <b>'jmcarralerom@gmail.com'</b>
-        <em>echo</em> <b>'https://es.linkedin.com/in/jose-maria-carralero-martin-200099173'</b>
-        <em>echo</em> <b>'https://github.com/licontre'</b>
-      }
-    }
-    <em>stage</em>(<b>'Tools'</b>) {
-      <em>parallel</em> {
-        <em>stage</em>(<b>'Testing'</b>) {
-          <em>steps</em> {
-<i>            // Test automation</i>
-            <em>echo</em> <b>'Java, JUnit 5, TestNG, Selenium, Serenity'</b>
-            <em>echo</em> <b>'SoapUI and Postman for REST and SOAP APIs'</b>
-          }
-        }
-        <em>stage</em>(<b>'DevOps'</b>) {
-          <em>steps</em> {
-<i>            // CI/CD and operations</i>
-            <em>echo</em> <b>'Jenkins, Groovy, Git, Docker, Ansible'</b>
-            <em>echo</em> <b>'Linux, Bash, AWS, Kibana'</b>
-            <em>echo</em> <b>'Jira, ServiceNow'</b>
-          }
-        }
-      }
-    }
-    <em>stage</em>(<b>'Education'</b>) {
-      <em>steps</em> {
-<i>        // San Estanislao de Kostka | 2009 – 2011</i>
-        <em>echo</em> <b>'Science programme'</b>
-<i>        // University of Málaga: Industrial Engineering studies | 2012 – 2015</i>
-        <em>echo</em> <b>'Industrial Engineering'</b>
-<i>        // University of Málaga: BSc Computer Science | 2015 – 2019</i>
-        <em>echo</em> <b>'Bachelor of Science in Computer Science'</b>
-      }
-    }
-    <em>stage</em>(<b>'Work Experience'</b>) {
-      <em>steps</em> {
-<i>        // Software QA Developer, Vodafone | Jan 2023 – Present</i>
-        <em>echo</em> <b>'Plan and organise sprint tasks in IoT within Agile SAFe'</b>
-        <em>echo</em> <b>'Refactor tests to reduce code redundancy and introduce new frameworks'</b>
-        <em>echo</em> <b>'Lead the creation of task-automation tools that boost team efficiency'</b>
-<i>        // Software QA Developer, Adidas | Jun 2022 – Dec 2022</i>
-        <em>echo</em> <b>'Automated product APIs with Serenity and Java'</b>
-        <em>echo</em> <b>'Worked with AWS, FTP, XML messaging, SAP and e-commerce services'</b>
-        <em>echo</em> <b>'Built a Swagger response validator for a third-party service'</b>
-<i>        // Automation Tester, Accenture (Amadeus) | Mar 2021 – Jun 2022</i>
-        <em>echo</em> <b>'Validated and reviewed code and documentation in the Payment team (SAFe)'</b>
-        <em>echo</em> <b>'Maintained HP-ALM test sets and reported deliveries and bugs'</b>
-        <em>echo</em> <b>'Built a tool that automated a manual payment flow on an external site'</b>
-<i>        // Integration and BI, TCS (Roche) | May 2020 – Mar 2021</i>
-        <em>echo</em> <b>'Provided 24/7 incident support using ServiceNow'</b>
-        <em>echo</em> <b>'Worked with webMethods, TIBCO, Cloudera, Tableau and Informatica PowerCenter'</b>
-        <em>echo</em> <b>'Managed Linux permissions, processes and cluster resources'</b>
-<i>        // QA Tester, TCS (Iberia) | Oct 2019 – May 2020</i>
-        <em>echo</em> <b>'Automated build and deployment lifecycle and ran statistical analysis'</b>
-        <em>echo</em> <b>'Performed manual and regression testing, addressing false positives and missed bugs'</b>
-        <em>echo</em> <b>'Supported third-party companies and helped plan test strategy'</b>
-<i>        // QA Tester Intern, Ericsson (Málaga) | Apr 2019 – Sep 2019</i>
-        <em>echo</em> <b>'Started in software development with .NET and Linux tooling, during the Computer Science degree'</b>
-      }
-    }
-    <em>stage</em>(<b>'Awards &amp; Certifications'</b>) {
-      <em>parallel</em> {
-        <em>stage</em>(<b>'Certifications'</b>) {
-          <em>steps</em> {
-<i>            // ISTQB Certified Tester Foundation Level v4.0</i>
-            <em>echo</em> <b>'https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/'</b>
-<i>            // AWS Solutions Architect Associate | 2020</i>
-            <em>echo</em> <b>'assets/doc/aws.pdf'</b>
-<i>            // The Complete dbt Bootcamp</i>
-            <em>echo</em> <b>'assets/doc/dbt.pdf'</b>
-<i>            // Tableau Training for Data Science</i>
-            <em>echo</em> <b>'assets/doc/tableau.pdf'</b>
-          }
-        }
-        <em>stage</em>(<b>'Awards'</b>) {
-          <em>steps</em> {
-<i>            // Honours and recognition</i>
-            <em>echo</em> <b>'Intelligent Systems II, with honours'</b>
-            <em>echo</em> <b>'Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)'</b>
-          }
-        }
-      }
-    }
-    <em>stage</em>(<b>'Projects'</b>) {
-      <em>steps</em> {
-<i>        // licoScripts</i>
-        <em>echo</em> <b>'https://github.com/licontre/licoScripts'</b>
-<i>        // getDiskInfoXlsx</i>
-        <em>echo</em> <b>'https://github.com/licontre/getDiskInfoXlsx'</b>
-<i>        // GrupoScout</i>
-        <em>echo</em> <b>'https://github.com/licontre/GrupoScout'</b>
-      }
-    }
-    <em>stage</em>(<b>'Hobbies'</b>) {
-      <em>steps</em> {
-<i>        // Outside work</i>
-        <em>echo</em> <b>'Basketball, playing in a street league'</b>
-        <em>echo</em> <b>'Outdoors with friends and my dog, and Málaga\'s beaches'</b>
-        <em>echo</em> <b>'Tech blogs and side coding'</b>
-      }
-    }
-  }
-}</code></pre>
+<article id="text" class="view" hidden></article>
+<pre id="jenkinsfile" class="view" hidden><code></code></pre>
 </main>
-<script>const DATA={"name":"Jose María Carralero Martín","role":"Software QA Developer","location":"Málaga, Spain","stages":[{"name":"Personal Information","branches":[{"name":"Profile","steps":[{"title":"About me","cmd":"whoami","out":["Automation engineer in software quality assurance","Experience in test automation, functional testing, test data management and airline-domain analysis"]},{"title":"Contact","cmd":"cat contact.txt","out":["jmcarralerom@gmail.com","https://es.linkedin.com/in/jose-maria-carralero-martin-200099173","https://github.com/licontre"]}]}]},{"name":"Tools","branches":[{"name":"Testing","steps":[{"title":"Test automation","cmd":"mvn verify","out":["Java, JUnit 5, TestNG, Selenium, Serenity","SoapUI and Postman for REST and SOAP APIs"]}]},{"name":"DevOps","steps":[{"title":"CI/CD and operations","cmd":"ansible-playbook tools.yml","out":["Jenkins, Groovy, Git, Docker, Ansible","Linux, Bash, AWS, Kibana","Jira, ServiceNow"]}]}]},{"name":"Education","branches":[{"name":"Studies","steps":[{"title":"San Estanislao de Kostka","date":"2009 – 2011","cmd":"git checkout school","out":["Science programme"]},{"title":"University of Málaga: Industrial Engineering studies","date":"2012 – 2015","cmd":"git checkout industrial","out":["Industrial Engineering"]},{"title":"University of Málaga: BSc Computer Science","date":"2015 – 2019","cmd":"git checkout cs","out":["Bachelor of Science in Computer Science"]}]}]},{"name":"Work Experience","branches":[{"name":"Career","steps":[{"title":"Software QA Developer, Vodafone","date":"Jan 2023 – Present","current":true,"cmd":"deploy vodafone --field iot","out":["Plan and organise sprint tasks in IoT within Agile SAFe","Refactor tests to reduce code redundancy and introduce new frameworks","Lead the creation of task-automation tools that boost team efficiency"]},{"title":"Software QA Developer, Adidas","date":"Jun 2022 – Dec 2022","cmd":"mvn test -Dproduct=adidas","out":["Automated product APIs with Serenity and Java","Worked with AWS, FTP, XML messaging, SAP and e-commerce services","Built a Swagger response validator for a third-party service"]},{"title":"Automation Tester, Accenture (Amadeus)","date":"Mar 2021 – Jun 2022","cmd":"newman run payments","out":["Validated and reviewed code and documentation in the Payment team (SAFe)","Maintained HP-ALM test sets and reported deliveries and bugs","Built a tool that automated a manual payment flow on an external site"]},{"title":"Integration and BI, TCS (Roche)","date":"May 2020 – Mar 2021","cmd":"systemctl status support","out":["Provided 24/7 incident support using ServiceNow","Worked with webMethods, TIBCO, Cloudera, Tableau and Informatica PowerCenter","Managed Linux permissions, processes and cluster resources"]},{"title":"QA Tester, TCS (Iberia)","date":"Oct 2019 – May 2020","cmd":"./regression.sh","out":["Automated build and deployment lifecycle and ran statistical analysis","Performed manual and regression testing, addressing false positives and missed bugs","Supported third-party companies and helped plan test strategy"]},{"title":"QA Tester Intern, Ericsson (Málaga)","date":"Apr 2019 – Sep 2019","cmd":"git init career","out":["Started in software development with .NET and Linux tooling, during the Computer Science degree"]}]}]},{"name":"Awards & Certifications","branches":[{"name":"Certifications","steps":[{"title":"ISTQB Certified Tester Foundation Level v4.0","cmd":"verify ctfl","out":["https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/"]},{"title":"AWS Solutions Architect Associate","date":"2020","cmd":"aws sts get-caller-identity","out":["assets/doc/aws.pdf"]},{"title":"The Complete dbt Bootcamp","cmd":"dbt run","out":["assets/doc/dbt.pdf"]},{"title":"Tableau Training for Data Science","cmd":"open tableau","out":["assets/doc/tableau.pdf"]}]},{"name":"Awards","steps":[{"title":"Honours and recognition","cmd":"cat awards.log","out":["Intelligent Systems II, with honours","Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)"]}]}]},{"name":"Projects","branches":[{"name":"GitHub","steps":[{"title":"licoScripts","cmd":"git clone licoScripts","out":["https://github.com/licontre/licoScripts"]},{"title":"getDiskInfoXlsx","cmd":"git clone getDiskInfoXlsx","out":["https://github.com/licontre/getDiskInfoXlsx"]},{"title":"GrupoScout","cmd":"git clone GrupoScout","out":["https://github.com/licontre/GrupoScout"]}]}]},{"name":"Hobbies","branches":[{"name":"Off duty","steps":[{"title":"Outside work","cmd":"uptime","out":["Basketball, playing in a street league","Outdoors with friends and my dog, and Málaga's beaches","Tech blogs and side coding"]}]}]}]};</script><script src="app.js"></script></body></html>
+<noscript><p>This page needs JavaScript to show the resume.</p></noscript>
+<script src="app.js"></script></body></html>
