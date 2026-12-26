@@ -2,6 +2,14 @@ const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 const graph = $('#graph'), svg = graph.querySelector('svg'), cols = [];
 
+const list = x => x || [];
+const isLink = o => /^(https?:\/\/|assets\/)/.test(o);
+function line(tag, o) {
+  const p = el(tag), mail = /^\S+@\S+\.\S+$/.test(o);
+  if (!isLink(o) && !mail) { p.textContent = o; return p; }
+  const a = el('a', '', o); a.href = mail ? 'mailto:' + o : o; p.append(a); return p;
+}
+
 function column(label, nodes) {
   const col = el('div', 'col');
   col.append(el('h2', '', label));
@@ -17,25 +25,71 @@ function node(label, cls, onClick) {
 function show(stage, branch) {
   const box = $('#console');
   box.replaceChildren(el('h2', '', `Steps: ${stage.name} / ${branch.name}`));
-  branch.steps.forEach((s, i) => {
+  list(branch.steps).forEach((s, i) => {
     const d = el('details'), sum = el('summary'), pre = el('div', 'out');
     d.open = i === 0;
     sum.append(el('span', s.current ? 'run' : 'ok', s.current ? '●' : '✓'), el('span', '', s.title), el('time', '', s.date || ''));
-    pre.append(el('p', 'cmd', '$ ' + s.cmd));
-    s.out.forEach(o => {
-      const p = el('p'), isLink = /^(https|assets\/)/.test(o);
-      const t = el(isLink ? 'a' : 'span', '', o);
-      if (isLink) t.href = o;
-      p.append('• ', t); pre.append(p);
+    if (s.cmd) pre.append(el('p', 'cmd', '$ ' + s.cmd));
+    list(s.out).forEach(o => {
+      const p = line('p', o);
+      if (!s.prose) p.prepend('• ');
+      pre.append(p);
     });
     d.append(sum, pre); box.append(d);
   });
 }
 
-column('Start', [node('', 'end')]);
-DATA.stages.forEach(s => column(s.name, s.branches.map(b =>
-  node(b.name, b.steps.some(x => x.current) ? 'current' : 'done', () => show(s, b)))));
-column('End', [node('', 'end')]);
+function render(DATA) {
+  const stages = list(DATA.stages);
+  document.title = [DATA.name, DATA.role].filter(Boolean).join(' | ');
+  if (DATA.color) document.documentElement.style.setProperty('--green', DATA.color);
+  $('#name').textContent = DATA.name;
+  [['Branch', DATA.branch || 'main'], ['Commit', DATA.commit || 'HEAD'], ['Role', DATA.role], ['Location', DATA.location]].forEach(([k, v]) => {
+    const d = el('div'); d.append(el('dt', '', k), el('dd', '', v)); $('#meta').append(d);
+  });
+
+  column('Start', [node('', 'end')]);
+  stages.forEach(s => column(s.name, list(s.branches).map(b =>
+    node(b.name, list(b.steps).some(x => x.current) ? 'current' : 'done', () => show(s, b)))));
+  column('End', [node('', 'end')]);
+
+  const text = $('#text'), head = el('div', 'print-head');
+  head.append(el('h1', '', DATA.name), el('p', '', [DATA.role, DATA.location].filter(Boolean).join(', ')));
+  text.append(head);
+  stages.forEach(s => {
+    const sec = el('section'); sec.append(el('h2', '', s.name));
+    list(s.branches).flatMap(b => list(b.steps)).forEach(t => {
+      const h = el('h3', '', t.title); if (t.date) h.append(' ', el('span', '', t.date));
+      const body = el(t.prose ? 'div' : 'ul');
+      list(t.out).forEach(o => body.append(line(t.prose ? 'p' : 'li', o)));
+      sec.append(h, body);
+    });
+    text.append(sec);
+  });
+  jenkinsfile(stages);
+}
+
+// Jenkinsfile view: a stage with several branches becomes a parallel block.
+function jenkinsfile(stages) {
+  const q = s => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, ' ') + "'";
+  const block = (name, steps, p) => {
+    const body = list(steps).flatMap(t => [`${p}    // ${[t.title, t.date].filter(Boolean).join(' | ')}`,
+      ...list(t.out).map(o => `${p}    echo ${q(o)}`)]);
+    return [`${p}stage(${q(name)}) {`, `${p}  steps {`, ...body, `${p}  }`, `${p}}`];
+  };
+  const lines = ['pipeline {', '  agent any', '  stages {', ...stages.flatMap(s => list(s.branches).length > 1
+    ? [`    stage(${q(s.name)}) {`, '      parallel {', ...s.branches.flatMap(b => block(b.name, b.steps, '        ')), '      }', '    }']
+    : block(s.name, list(s.branches)[0]?.steps, '    ')), '  }', '}'];
+  const code = $('#jenkinsfile code');
+  lines.forEach(l => {
+    if (l.trim().startsWith('//')) return code.append(el('i', '', l), '\n');
+    l.split(/('(?:\\.|[^'\\])*')/).forEach((part, i) => {
+      if (i % 2) return code.append(el('b', '', part));
+      part.split(/\b(pipeline|agent|any|stages|stage|steps|parallel|echo)\b/).forEach((w, j) => code.append(j % 2 ? el('em', '', w) : w));
+    });
+    code.append('\n');
+  });
+}
 
 // Parallel nodes fork from, and merge into, a junction on the main line.
 function draw() {
@@ -61,7 +115,14 @@ function route() {
   draw();
 }
 addEventListener('hashchange', route);
-route();
 $('#pdf').onclick = () => print();
-const start = [...graph.querySelectorAll('button')];
-(start.find(b => b.querySelector('.current')) || start[0]).click();
+
+fetch('resume.json', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(data => {
+    render(data);
+    route();
+    const buttons = [...graph.querySelectorAll('button')];
+    (buttons.find(b => b.querySelector('.current')) || buttons[0])?.click();
+  })
+  .catch(e => $('#console').replaceChildren(el('p', '', 'Could not load resume.json: ' + e.message)));
