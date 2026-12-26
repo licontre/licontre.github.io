@@ -66,22 +66,15 @@
    "name": "Education",
    "branches": [
     {
-     "name": "Studies",
+     "name": "University",
      "steps": [
-      {
-       "title": "San Estanislao de Kostka",
-       "date": "2009 – 2011",
-       "cmd": "git checkout school",
-       "out": [
-        "Science programme"
-       ]
-      },
       {
        "title": "University of Málaga: Industrial Engineering studies",
        "date": "2012 – 2015",
        "cmd": "git checkout industrial",
        "out": [
-        "Industrial Engineering"
+        "Industrial Engineering",
+        "Not completed"
        ]
       },
       {
@@ -93,76 +86,24 @@
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "name": "Work Experience",
-   "branches": [
+    },
     {
-     "name": "Career",
+     "name": "Studies",
      "steps": [
       {
-       "title": "Software QA Developer, Vodafone",
-       "date": "Jan 2023 – Present",
-       "current": true,
-       "cmd": "deploy vodafone --field iot",
+       "title": "San Estanislao de Kostka",
+       "date": "2009 – 2011",
+       "cmd": "git checkout school",
        "out": [
-        "At Vodafone as a Software QA Developer in the field of IoT, I organized and planned tasks within the Agile SAFe framework for upcoming sprints. My role involved refactoring existing tests to diminish code redundancy and implementing novel frameworks. Additionally, I spearheaded the creation of tools for task automation, simplifying daily operations and boosting team efficiency. Furthermore, at Vodafone, I focused on innovating solutions that boosted team productivity and streamlined processes. By developing new frameworks and tools, I actively contributed to enhancing overall project success and driving innovation within the team. My initiatives and contributions at Vodafone reflect my commitment to delivering high-quality results and optimizing operational workflows."
-       ],
-       "prose": true
-      },
-      {
-       "title": "Software QA Developer, Adidas",
-       "date": "Jun 2022 – Dec 2022",
-       "cmd": "mvn test -Dproduct=adidas",
-       "out": [
-        "I worked as Software Developer in Test Automation, doing the automation of the product APIs, we used serenity as automation framework with Java. Here We had to deal with many different technologies, because the data displayed on adidas apps are got from different parties. We had to work with AWS, FTPs, XML messaging, SAP, and more information provided from different ecommerce services. Here I spent a few month because the workplace was far away from my home town, despite of that I belive I did some extra work apart of my daily taks, like a swagger validator where we use the swagger specification downloaded from that thirdparty service, and with a java library we could validate our received responses against it. I took that idea from one of my previous jobs where it was implemented on the API it self, not in the test, like I did; I followed that approach because I though it will have less impact because adidas was not mature enough."
-       ],
-       "prose": true
-      },
-      {
-       "title": "Automation Tester, Accenture (Amadeus)",
-       "date": "Mar 2021 – Jun 2022",
-       "cmd": "newman run payments",
-       "out": [
-        "I worked at this company as automation tester in the Payment team where I validated and review the code delivered as well as the documentation. As defect tracking tool we use HP-ALM where we own tests set, which are updated regularly by me each release to add new tests and run them. Also I was in touch with the delivery Manager to inform about our deliveries and bugs found. I have developed here a tool to automate the payment in an external website, before it was done manually, reducing the manual tests set. Here mainly we work using postman for the automation of the REST API calls."
-       ],
-       "prose": true
-      },
-      {
-       "title": "Integration and BI, TCS (Roche)",
-       "date": "May 2020 – Mar 2021",
-       "cmd": "systemctl status support",
-       "out": [
-        "I worked at this company providing 24/7 support and resolving incidents for clients of this important Pharmaceutical company in the Integration and Business Intelligence departments. I started the project remotely been able to adapt to my new role quickly. Here we were working with ServiceNow as Incident Management tool to deal with the different technologies Webmethods, Tibco, Cloudera, Tableau, Inforamtica PowerCenter, JDV and more technologies. We worked mostly with Linux granting permissions, ownerships and managing Processes as well as Resources of the clusters and Hosts."
-       ],
-       "prose": true
-      },
-      {
-       "title": "QA Tester, TCS (Iberia)",
-       "date": "Oct 2019 – May 2020",
-       "cmd": "./regression.sh",
-       "out": [
-        "During my Internship in the Quality Assurance Department I was able to automate the lifecycle (build, deployment) of the software development, test that application and execute some statistical analysis for different purposes. I developed both regression and manual testing. In addition, as part of the test team achieved compliancy with the current developed tests through extensive analysis and reconfiguration. Typical challenges like undetected bugs, false positives were addressed. Extensive support and communication to third party companies was also required. In addition, I provided regression test for my team, and worked hand in hand with the group to create a strategy for the upcoming features and requirements for other development teams. During the time spent in this organization, the opportunity to learn and apply my knowledge has allowed me to further understand real systems development and testing in large enterprises and businesses. The challenges faced and the experienced gained will allow me to be an asset in any large organizations’ development team."
-       ],
-       "prose": true
-      },
-      {
-       "title": "QA Tester Intern, Ericsson (Málaga)",
-       "date": "Apr 2019 – Sep 2019",
-       "cmd": "git init career",
-       "out": [
-        "Before starting my professional career, I had Java, JUnit, and Selenium Knowledge due to my degree and my personal preparation into the current tools like bash scripting, Linux architecture, Selenium, TestNG and so more. Here I began my professional career, where I learned the basics about how to work and software development. There we were working a wide tools set, using .Net and Linux environment, as well as, private and open source applications."
-       ],
-       "prose": true
+        "Science programme"
+       ]
       }
      ]
     }
    ]
   },
-{
-   "name": "Work Experience 2",
+  {
+   "name": "Work Experience",
    "branches": [
     {
      "name": "Vodafone IoT",
@@ -193,30 +134,10 @@
       }
      ]
     },
-    
     {
-     "name": "Career",
-     "steps": [
-      {
-       "title": "Software QA Developer, Vodafone",
-       "date": "Jan 2023 – Present",
-       "current": true,
-       "cmd": "deploy vodafone --field iot",
-       "out": [
-        "At Vodafone as a Software QA Developer in the field of IoT, I organized and planned tasks within the Agile SAFe framework for upcoming sprints. My role involved refactoring existing tests to diminish code redundancy and implementing novel frameworks. Additionally, I spearheaded the creation of tools for task automation, simplifying daily operations and boosting team efficiency. Furthermore, at Vodafone, I focused on innovating solutions that boosted team productivity and streamlined processes. By developing new frameworks and tools, I actively contributed to enhancing overall project success and driving innovation within the team. My initiatives and contributions at Vodafone reflect my commitment to delivering high-quality results and optimizing operational workflows."
-       ],
-       "prose": true
-      },
-      {
-       "title": "Software QA Developer, Adidas",
-       "date": "Jun 2022 – Dec 2022",
-       "cmd": "mvn test -Dproduct=adidas",
-       "out": [
-        "I worked as Software Developer in Test Automation, doing the automation of the product APIs, we used serenity as automation framework with Java. Here We had to deal with many different technologies, because the data displayed on adidas apps are got from different parties. We had to work with AWS, FTPs, XML messaging, SAP, and more information provided from different ecommerce services. Here I spent a few month because the workplace was far away from my home town, despite of that I belive I did some extra work apart of my daily taks, like a swagger validator where we use the swagger specification downloaded from that thirdparty service, and with a java library we could validate our received responses against it. I took that idea from one of my previous jobs where it was implemented on the API it self, not in the test, like I did; I followed that approach because I though it will have less impact because adidas was not mature enough."
-       ],
-       "prose": true
-      },
-      {
+      "name": "Accenture",
+      "steps":[
+        {
        "title": "Automation Tester, Accenture (Amadeus)",
        "date": "Mar 2021 – Jun 2022",
        "cmd": "newman run payments",
@@ -224,40 +145,48 @@
         "I worked at this company as automation tester in the Payment team where I validated and review the code delivered as well as the documentation. As defect tracking tool we use HP-ALM where we own tests set, which are updated regularly by me each release to add new tests and run them. Also I was in touch with the delivery Manager to inform about our deliveries and bugs found. I have developed here a tool to automate the payment in an external website, before it was done manually, reducing the manual tests set. Here mainly we work using postman for the automation of the REST API calls."
        ],
        "prose": true
-      },
-      {
-       "title": "Integration and BI, TCS (Roche)",
-       "date": "May 2020 – Mar 2021",
-       "cmd": "systemctl status support",
-       "out": [
-        "I worked at this company providing 24/7 support and resolving incidents for clients of this important Pharmaceutical company in the Integration and Business Intelligence departments. I started the project remotely been able to adapt to my new role quickly. Here we were working with ServiceNow as Incident Management tool to deal with the different technologies Webmethods, Tibco, Cloudera, Tableau, Inforamtica PowerCenter, JDV and more technologies. We worked mostly with Linux granting permissions, ownerships and managing Processes as well as Resources of the clusters and Hosts."
-       ],
-       "prose": true
-      },
-      {
-       "title": "QA Tester, TCS (Iberia)",
-       "date": "Oct 2019 – May 2020",
-       "cmd": "./regression.sh",
-       "out": [
-        "During my Internship in the Quality Assurance Department I was able to automate the lifecycle (build, deployment) of the software development, test that application and execute some statistical analysis for different purposes. I developed both regression and manual testing. In addition, as part of the test team achieved compliancy with the current developed tests through extensive analysis and reconfiguration. Typical challenges like undetected bugs, false positives were addressed. Extensive support and communication to third party companies was also required. In addition, I provided regression test for my team, and worked hand in hand with the group to create a strategy for the upcoming features and requirements for other development teams. During the time spent in this organization, the opportunity to learn and apply my knowledge has allowed me to further understand real systems development and testing in large enterprises and businesses. The challenges faced and the experienced gained will allow me to be an asset in any large organizations’ development team."
-       ],
-       "prose": true
-      },
-      {
-       "title": "QA Tester Intern, Ericsson (Málaga)",
-       "date": "Apr 2019 – Sep 2019",
-       "cmd": "git init career",
-       "out": [
-        "Before starting my professional career, I had Java, JUnit, and Selenium Knowledge due to my degree and my personal preparation into the current tools like bash scripting, Linux architecture, Selenium, TestNG and so more. Here I began my professional career, where I learned the basics about how to work and software development. There we were working a wide tools set, using .Net and Linux environment, as well as, private and open source applications."
-       ],
-       "prose": true
-      }
-     ]
+        }
+      ]
+    },
+    {
+      "name": "TATA Consultancy Services - TCS",
+      "steps":[
+        {
+         "title": "Integration and BI, TCS (Roche)",
+         "date": "May 2020 – Mar 2021",
+         "cmd": "systemctl status support",
+         "out": [
+          "I worked at this company providing 24/7 support and resolving incidents for clients of this important Pharmaceutical company in the Integration and Business Intelligence departments. I started the project remotely been able to adapt to my new role quickly. Here we were working with ServiceNow as Incident Management tool to deal with the different technologies Webmethods, Tibco, Cloudera, Tableau, Inforamtica PowerCenter, JDV and more technologies. We worked mostly with Linux granting permissions, ownerships and managing Processes as well as Resources of the clusters and Hosts."
+         ],
+         "prose": true
+        },
+        {
+         "title": "QA Tester, TCS (Iberia)",
+         "date": "Oct 2019 – May 2020",
+         "cmd": "./regression.sh",
+         "out": [
+          "During my Internship in the Quality Assurance Department I was able to automate the lifecycle (build, deployment) of the software development, test that application and execute some statistical analysis for different purposes. I developed both regression and manual testing. In addition, as part of the test team achieved compliancy with the current developed tests through extensive analysis and reconfiguration. Typical challenges like undetected bugs, false positives were addressed. Extensive support and communication to third party companies was also required. In addition, I provided regression test for my team, and worked hand in hand with the group to create a strategy for the upcoming features and requirements for other development teams. During the time spent in this organization, the opportunity to learn and apply my knowledge has allowed me to further understand real systems development and testing in large enterprises and businesses. The challenges faced and the experienced gained will allow me to be an asset in any large organizations’ development team."
+         ],
+         "prose": true
+        }
+      ]
+    },
+    {
+      "name": "Internship - Ericcson",
+      "steps":[
+        {
+         "title": "QA Tester Intern, Ericsson (Málaga)",
+         "date": "Apr 2019 – Sep 2019",
+         "cmd": "git init career",
+         "out": [
+          "Before starting my professional career, I had Java, JUnit, and Selenium Knowledge due to my degree and my personal preparation into the current tools like bash scripting, Linux architecture, Selenium, TestNG and so more. Here I began my professional career, where I learned the basics about how to work and software development. There we were working a wide tools set, using .Net and Linux environment, as well as, private and open source applications."
+         ],
+         "prose": true
+        }
+      ]
     }
    ]
   },
-
-
   {
    "name": "Awards & Certifications",
    "branches": [
