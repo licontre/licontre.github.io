@@ -15,7 +15,7 @@
               "out": [
                 "Test Lead and QA Automation Engineer with 7+ years driving test strategy, automation, and release quality",
                 "Specialised in Java test automation, API/contract testing, CI/CD enablement, and reducing E2E/regression bottlenecks",
-                "Proven track record across IoT, retail, airline and pharmaceutical environments"
+                "Proven track record across IoT, retail, airline, and pharmaceutical environments"
               ]
             },
             {
@@ -146,7 +146,7 @@
               "cmd": "mvn test -Dproduct=adidas",
               "out": [
                 "Automated product API tests using Java and Serenity during a Salesforce-to-in-house migration requiring cloned APIs with identical fields, formats, and JSON contracts",
-                "Built a Java-based Swagger validator to verify third-party API responses against specifications and safeguard contract compatibility",
+                "Built a Java-based Swagger validator to verify third-party API responses against specifications, catching payload and contract drift before release",
                 "Integrated data across multiple providers using AWS, FTP, XML messaging, SAP, and e-commerce services"
               ],
               "prose": true
@@ -280,7 +280,7 @@
               "title": "licoScripts",
               "cmd": "git clone licoScripts",
               "out": [
-                "JavaScript and Tampermonkey user scripts, including workflow helpers built during my Roche role",
+                "JavaScript and Tampermonkey user scripts, including workflow helpers built during my Roche role to speed up repetitive browser tasks",
                 "https://github.com/licontre/licoScripts"
               ]
             },
@@ -288,7 +288,7 @@
               "title": "getDiskInfoXlsx",
               "cmd": "git clone getDiskInfoXlsx",
               "out": [
-                "Python script for inspecting and reporting remote filesystems",
+                "Python script for inspecting remote filesystems and exporting structured storage reports to Excel",
                 "https://github.com/licontre/getDiskInfoXlsx"
               ]
             },
@@ -296,6 +296,7 @@
               "title": "GrupoScout",
               "cmd": "git clone GrupoScout",
               "out": [
+                "Community and activity management project hosted on GitHub",
                 "https://github.com/licontre/GrupoScout"
               ]
             }
@@ -305,12 +306,14 @@
     },
     {
       "name": "Hobbies",
+      "pdf": false,
       "branches": [
         {
           "name": "Off duty",
           "steps": [
             {
               "title": "Outside work",
+              "photos": ["assets/img/hobbies/lagarto_limon.jpg"],
               "cmd": "uptime",
               "out": [
                 "Basketball in a senior league"
@@ -325,6 +328,7 @@
             },
             {
               "title": "Fishing",
+              "photos": ["assets/img/hobbies/fishing-sunset.jpg", "assets/img/hobbies/fishing-surfcasting.jpg", "assets/img/hobbies/fishing-boat.jpg"],
               "cmd": "uptime",
               "out": [
                 "Egging, spinning, surfcasting and jigging"

@@ -35,6 +35,16 @@ function show(stage, branch) {
       if (!s.prose) p.prepend('• ');
       pre.append(p);
     });
+    if (s.photos) {
+      const gallery = el('div', 'photos');
+      s.photos.forEach(src => {
+        const a = el('a'), img = el('img');
+        a.href = src; a.target = '_blank';
+        img.src = src; img.alt = s.title; img.loading = 'lazy';
+        a.append(img); gallery.append(a);
+      });
+      pre.append(gallery);
+    }
     d.append(sum, pre); box.append(d);
   });
 }
@@ -57,7 +67,7 @@ function render(DATA) {
   head.append(el('h1', '', DATA.name), el('p', '', [DATA.role, DATA.location].filter(Boolean).join(', ')));
   text.append(head);
   stages.forEach(s => {
-    const sec = el('section'); sec.append(el('h2', '', s.name));
+    const sec = el('section', s.pdf === false ? 'no-pdf' : ''); sec.append(el('h2', '', s.name));
     list(s.branches).flatMap(b => list(b.steps)).forEach(t => {
       const h = el('h3', '', t.title); if (t.date) h.append(' ', el('span', '', t.date));
       const body = el(t.prose ? 'div' : 'ul');
