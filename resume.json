@@ -1,293 +1,335 @@
 {
- "name": "Jose María Carralero Martín",
- "role": "Software QA Developer",
- "location": "Málaga, Spain",
- "stages": [
-  {
-   "name": "Personal Information",
-   "branches": [
+  "name": "Jose María Carralero Martín",
+  "role": "QA Automation Engineer",
+  "location": "Málaga, Spain",
+  "stages": [
     {
-     "name": "Profile",
-     "steps": [
-      {
-       "title": "About me",
-       "cmd": "whoami",
-       "out": [
-        "Automation engineer in software quality assurance",
-        "Experience in test automation, functional testing, test data management and airline-domain analysis"
-       ]
-      },
-      {
-       "title": "Contact",
-       "cmd": "cat contact.txt",
-       "out": [
-        "jmcarralerom@gmail.com",
-        "https://es.linkedin.com/in/jose-maria-carralero-martin-200099173",
-        "https://github.com/licontre"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Tools",
-   "branches": [
-    {
-     "name": "Testing",
-     "steps": [
-      {
-       "title": "Test automation",
-       "cmd": "mvn verify",
-       "out": [
-        "Java, JUnit 5, TestNG, Selenium, Serenity",
-        "SoapUI and Postman for REST and SOAP APIs"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "DevOps",
-     "steps": [
-      {
-       "title": "CI/CD and operations",
-       "cmd": "ansible-playbook tools.yml",
-       "out": [
-        "Jenkins, Groovy, Git, Docker, Ansible",
-        "Linux, Bash, AWS, Kibana",
-        "Jira, ServiceNow"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Education",
-   "branches": [
-    {
-     "name": "University",
-     "steps": [
-      {
-       "title": "University of Málaga: Industrial Engineering studies",
-       "date": "2012 – 2015",
-       "cmd": "git checkout industrial",
-       "out": [
-        "Industrial Engineering",
-        "Not completed"
-       ]
-      },
-      {
-       "title": "University of Málaga: BSc Computer Science",
-       "date": "2015 – 2019",
-       "cmd": "git checkout cs",
-       "out": [
-        "Bachelor of Science in Computer Science"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Studies",
-     "steps": [
-      {
-       "title": "San Estanislao de Kostka",
-       "date": "2009 – 2011",
-       "cmd": "git checkout school",
-       "out": [
-        "Science programme"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Work Experience",
-   "branches": [
-    {
-     "name": "Vodafone IoT",
-     "steps": [
-      {
-       "title": "Software QA Developer, Vodafone",
-       "date": "Jan 2023 – Present",
-       "current": true,
-       "cmd": "deploy vodafone --field iot",
-       "out": [
-        "At Vodafone as a Software QA Developer in the field of IoT, I organized and planned tasks within the Agile SAFe framework for upcoming sprints. My role involved refactoring existing tests to diminish code redundancy and implementing novel frameworks. Additionally, I spearheaded the creation of tools for task automation, simplifying daily operations and boosting team efficiency. Furthermore, at Vodafone, I focused on innovating solutions that boosted team productivity and streamlined processes. By developing new frameworks and tools, I actively contributed to enhancing overall project success and driving innovation within the team. My initiatives and contributions at Vodafone reflect my commitment to delivering high-quality results and optimizing operational workflows."
-       ],
-       "prose": true
-      }
-     ]
-    },
-    {
-     "name": "Adidas",
-     "steps": [
-      {
-       "title": "Software QA Developer, Adidas",
-       "date": "Jun 2022 – Dec 2022",
-       "cmd": "mvn test -Dproduct=adidas",
-       "out": [
-        "I worked as Software Developer in Test Automation, doing the automation of the product APIs, we used serenity as automation framework with Java. Here We had to deal with many different technologies, because the data displayed on adidas apps are got from different parties. We had to work with AWS, FTPs, XML messaging, SAP, and more information provided from different ecommerce services. Here I spent a few month because the workplace was far away from my home town, despite of that I belive I did some extra work apart of my daily taks, like a swagger validator where we use the swagger specification downloaded from that thirdparty service, and with a java library we could validate our received responses against it. I took that idea from one of my previous jobs where it was implemented on the API it self, not in the test, like I did; I followed that approach because I though it will have less impact because adidas was not mature enough."
-       ],
-       "prose": true
-      }
-     ]
-    },
-    {
-      "name": "Accenture",
-      "steps":[
+      "name": "Personal Information",
+      "branches": [
         {
-       "title": "Automation Tester, Accenture (Amadeus)",
-       "date": "Mar 2021 – Jun 2022",
-       "cmd": "newman run payments",
-       "out": [
-        "I worked at this company as automation tester in the Payment team where I validated and review the code delivered as well as the documentation. As defect tracking tool we use HP-ALM where we own tests set, which are updated regularly by me each release to add new tests and run them. Also I was in touch with the delivery Manager to inform about our deliveries and bugs found. I have developed here a tool to automate the payment in an external website, before it was done manually, reducing the manual tests set. Here mainly we work using postman for the automation of the REST API calls."
-       ],
-       "prose": true
+          "name": "Profile",
+          "steps": [
+            {
+              "title": "About me",
+              "cmd": "whoami",
+              "out": [
+                "QA Automation Engineer with 7+ years in software testing and development",
+                "Java test automation, API testing and CI/CD",
+                "Experience in IoT, retail, airline and pharmaceutical environments"
+              ]
+            },
+            {
+              "title": "Contact",
+              "cmd": "cat contact.txt",
+              "out": [
+                "jmcarralerom@gmail.com",
+                "https://es.linkedin.com/in/jose-maria-carralero-martin-200099173",
+                "https://github.com/licontre"
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "name": "TATA Consultancy Services - TCS",
-      "steps":[
+      "name": "Tools",
+      "branches": [
         {
-         "title": "Integration and BI, TCS (Roche)",
-         "date": "May 2020 – Mar 2021",
-         "cmd": "systemctl status support",
-         "out": [
-          "I worked at this company providing 24/7 support and resolving incidents for clients of this important Pharmaceutical company in the Integration and Business Intelligence departments. I started the project remotely been able to adapt to my new role quickly. Here we were working with ServiceNow as Incident Management tool to deal with the different technologies Webmethods, Tibco, Cloudera, Tableau, Inforamtica PowerCenter, JDV and more technologies. We worked mostly with Linux granting permissions, ownerships and managing Processes as well as Resources of the clusters and Hosts."
-         ],
-         "prose": true
+          "name": "Testing",
+          "steps": [
+            {
+              "title": "Test automation",
+              "cmd": "mvn verify",
+              "out": [
+                "Java, JUnit 5, TestNG, Selenium, Serenity",
+                "REST and SOAP API testing with SoapUI, Postman and Cucumber Frameworks"
+              ]
+            }
+          ]
         },
         {
-         "title": "QA Tester, TCS (Iberia)",
-         "date": "Oct 2019 – May 2020",
-         "cmd": "./regression.sh",
-         "out": [
-          "During my Internship in the Quality Assurance Department I was able to automate the lifecycle (build, deployment) of the software development, test that application and execute some statistical analysis for different purposes. I developed both regression and manual testing. In addition, as part of the test team achieved compliancy with the current developed tests through extensive analysis and reconfiguration. Typical challenges like undetected bugs, false positives were addressed. Extensive support and communication to third party companies was also required. In addition, I provided regression test for my team, and worked hand in hand with the group to create a strategy for the upcoming features and requirements for other development teams. During the time spent in this organization, the opportunity to learn and apply my knowledge has allowed me to further understand real systems development and testing in large enterprises and businesses. The challenges faced and the experienced gained will allow me to be an asset in any large organizations’ development team."
-         ],
-         "prose": true
+          "name": "DevOps",
+          "steps": [
+            {
+              "title": "CI/CD and operations",
+              "cmd": "ansible-playbook tools.yml",
+              "out": [
+                "CI/CD: Jenkins, Groovy, Git, Docker, Ansible, Helm",
+                "Platforms and monitoring: Linux, Bash, AWS, Kibana, Grafana, Kubernetes",
+                "Management: Jira, ServiceNow, Backstage"
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "name": "Internship - Ericcson",
-      "steps":[
+      "name": "Education",
+      "branches": [
         {
-         "title": "QA Tester Intern, Ericsson (Málaga)",
-         "date": "Apr 2019 – Sep 2019",
-         "cmd": "git init career",
-         "out": [
-          "Before starting my professional career, I had Java, JUnit, and Selenium Knowledge due to my degree and my personal preparation into the current tools like bash scripting, Linux architecture, Selenium, TestNG and so more. Here I began my professional career, where I learned the basics about how to work and software development. There we were working a wide tools set, using .Net and Linux environment, as well as, private and open source applications."
-         ],
-         "prose": true
+          "name": "University",
+          "steps": [
+            {
+              "title": "University of Málaga: BSc Computer Science",
+              "date": "2015 – 2019",
+              "cmd": "git checkout cs",
+              "out": [
+                "Bachelor of Science in Computer Science"
+              ]
+            },
+            {
+              "title": "University of Málaga: Industrial Engineering studies",
+              "date": "2012 – 2015",
+              "cmd": "git checkout industrial",
+              "out": [
+                "Coursework in Industrial Engineering (degree not completed)"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Studies",
+          "steps": [
+            {
+              "title": "San Estanislao de Kostka",
+              "date": "2009 – 2011",
+              "cmd": "git checkout school",
+              "out": [
+                "Science programme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Work Experience",
+      "branches": [
+        {
+          "name": "Vodafone IoT",
+          "steps": [
+            {
+              "title": "Test Lead, Vodafone",
+              "date": "Sep 2026 – Present",
+              "current": true,
+              "cmd": "promote vodafone --role test-lead",
+              "out": [
+                "Define the test strategy and test policy in a modernisation department",
+                "Drive testing activities and manage releases",
+                "Contribute to changing how the company is structured, adopting new tools and workflow frameworks"
+              ],
+              "prose": true
+            },
+            {
+              "title": "Software Developer in Test, Vodafone",
+              "date": "Jan 2023 – Sep 2026",
+              "cmd": "deploy vodafone --field iot",
+              "out": [
+                "Drove test automation and test strategy for my product area",
+                "Organised the work and test activities of two teams, planning sprints within Agile SAFe",
+                "Increased automated test coverage and removed manual test cases",
+                "Performed component, system integration and isolated performance testing",
+                "Refactored existing tests to reduce duplication and introduced new testing frameworks",
+                "Led the creation of task automation tools that simplified daily operations and improved team efficiency"
+              ],
+              "prose": true
+            }
+          ]
+        },
+        {
+          "name": "Adidas",
+          "steps": [
+            {
+              "title": "Software QA Developer, Adidas",
+              "date": "Jun 2022 – Dec 2022",
+              "cmd": "mvn test -Dproduct=adidas",
+              "out": [
+                "Automated product API tests using Java and Serenity",
+                "Worked with data from multiple providers across AWS, FTP, XML messaging, SAP and e-commerce services",
+                "Built a Java-based Swagger validator that checks third-party API responses against their specification"
+              ],
+              "prose": true
+            }
+          ]
+        },
+        {
+          "name": "Accenture",
+          "steps": [
+            {
+              "title": "Automation Tester, Accenture (Amadeus)",
+              "date": "Mar 2021 – Jun 2022",
+              "cmd": "newman run payments",
+              "out": [
+                "Validated and reviewed code and documentation in the Payments team",
+                "Maintained HP ALM test sets, adding and running new tests each release",
+                "Built a tool that automated payments on an external website, reducing the manual test set",
+                "Automated REST API calls with Postman",
+                "Reported deliveries and defects to the Delivery Manager"
+              ],
+              "prose": true
+            }
+          ]
+        },
+        {
+          "name": "Tata Consultancy Services (TCS)",
+          "steps": [
+            {
+              "title": "Integration and BI, TCS (Roche)",
+              "date": "May 2020 – Mar 2021",
+              "cmd": "systemctl status support",
+              "out": [
+                "Provided 24/7 support and incident resolution for Integration and Business Intelligence services, adapting quickly in a remote role",
+                "Managed incidents in ServiceNow across webMethods, TIBCO, Cloudera, Tableau, Informatica PowerCenter and JDV",
+                "Administered Linux permissions, ownership, processes and cluster resources"
+              ],
+              "prose": true
+            },
+            {
+              "title": "QA Tester, TCS (Iberia)",
+              "date": "Oct 2019 – May 2020",
+              "cmd": "./regression.sh",
+              "out": [
+                "Automated the software build and deployment lifecycle",
+                "Performed manual and regression testing, addressing undetected bugs and false positives",
+                "Brought existing tests into compliance through analysis and reconfiguration",
+                "Worked with the team on test strategy for upcoming features and other development teams' requirements",
+                "Provided support and communication to third-party companies"
+              ],
+              "prose": true
+            }
+          ]
+        },
+        {
+          "name": "Internship - Ericsson",
+          "steps": [
+            {
+              "title": "QA Tester Intern, Ericsson (Málaga)",
+              "date": "Apr 2019 – Sep 2019",
+              "cmd": "git init career",
+              "out": [
+                "Started my professional career applying Java, JUnit and Selenium knowledge",
+                "Learned software development practices in .NET and Linux environments",
+                "Worked with both proprietary and open-source tools"
+              ],
+              "prose": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Awards & Certifications",
+      "branches": [
+        {
+          "name": "Certifications",
+          "steps": [
+            {
+              "title": "ISTQB Certified Tester Foundation Level v4.0",
+              "cmd": "verify ctfl",
+              "out": [
+                "https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/"
+              ]
+            },
+            {
+              "title": "AWS Certified Solutions Architect – Associate",
+              "date": "2020",
+              "cmd": "aws sts get-caller-identity",
+              "out": [
+                "assets/doc/aws.pdf"
+              ]
+            },
+            {
+              "title": "The Complete dbt Bootcamp",
+              "cmd": "dbt run",
+              "out": [
+                "assets/doc/dbt.pdf"
+              ]
+            },
+            {
+              "title": "Tableau Training for Data Science",
+              "cmd": "open tableau",
+              "out": [
+                "assets/doc/tableau.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Awards",
+          "steps": [
+            {
+              "title": "Honours and recognition",
+              "cmd": "cat awards.log",
+              "out": [
+                "Intelligent Systems II, with honours",
+                "Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "branches": [
+        {
+          "name": "GitHub",
+          "steps": [
+            {
+              "title": "licoScripts",
+              "cmd": "git clone licoScripts",
+              "out": [
+                "https://github.com/licontre/licoScripts"
+              ]
+            },
+            {
+              "title": "getDiskInfoXlsx",
+              "cmd": "git clone getDiskInfoXlsx",
+              "out": [
+                "https://github.com/licontre/getDiskInfoXlsx"
+              ]
+            },
+            {
+              "title": "GrupoScout",
+              "cmd": "git clone GrupoScout",
+              "out": [
+                "https://github.com/licontre/GrupoScout"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobbies",
+      "branches": [
+        {
+          "name": "Off duty",
+          "steps": [
+            {
+              "title": "Outside work",
+              "cmd": "uptime",
+              "out": [
+                "Basketball in a senior league"
+              ]
+            },
+            {
+              "title": "Daily activities",
+              "cmd": "uptime",
+              "out": [
+                "Tech blogs and side coding"
+              ]
+            },
+            {
+              "title": "Fishing",
+              "cmd": "uptime",
+              "out": [
+                "Egging, spinning, surfcasting and jigging"
+              ]
+            }
+          ]
         }
       ]
     }
-   ]
-  },
-  {
-   "name": "Awards & Certifications",
-   "branches": [
-    {
-     "name": "Certifications",
-     "steps": [
-      {
-       "title": "ISTQB Certified Tester Foundation Level v4.0",
-       "cmd": "verify ctfl",
-       "out": [
-        "https://www.certible.com/verify/d420c2488e77b4c893206116aa748509/"
-       ]
-      },
-      {
-       "title": "AWS Solutions Architect Associate",
-       "date": "2020",
-       "cmd": "aws sts get-caller-identity",
-       "out": [
-        "assets/doc/aws.pdf"
-       ]
-      },
-      {
-       "title": "The Complete dbt Bootcamp",
-       "cmd": "dbt run",
-       "out": [
-        "assets/doc/dbt.pdf"
-       ]
-      },
-      {
-       "title": "Tableau Training for Data Science",
-       "cmd": "open tableau",
-       "out": [
-        "assets/doc/tableau.pdf"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Awards",
-     "steps": [
-      {
-       "title": "Honours and recognition",
-       "cmd": "cat awards.log",
-       "out": [
-        "Intelligent Systems II, with honours",
-        "Responsibly reported an input-validation vulnerability on an e-commerce platform (2020)"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Projects",
-   "branches": [
-    {
-     "name": "GitHub",
-     "steps": [
-      {
-       "title": "licoScripts",
-       "cmd": "git clone licoScripts",
-       "out": [
-        "https://github.com/licontre/licoScripts"
-       ]
-      },
-      {
-       "title": "getDiskInfoXlsx",
-       "cmd": "git clone getDiskInfoXlsx",
-       "out": [
-        "https://github.com/licontre/getDiskInfoXlsx"
-       ]
-      },
-      {
-       "title": "GrupoScout",
-       "cmd": "git clone GrupoScout",
-       "out": [
-        "https://github.com/licontre/GrupoScout"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Hobbies",
-   "branches": [
-    {
-     "name": "Off duty",
-     "steps": [
-      {
-       "title": "Outside work",
-       "cmd": "uptime",
-       "out": [
-        "Basketball, playing in a street league",
-        "Outdoors with friends and my dog, and Málaga's beaches",
-        "Tech blogs and side coding"
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

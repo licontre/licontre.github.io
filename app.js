@@ -108,20 +108,28 @@ function draw() {
 new ResizeObserver(draw).observe(graph);
 document.fonts.ready.then(draw);
 
-function route() {
-  const id = ['text', 'jenkinsfile'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'pipeline';
-  document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== id);
-  document.querySelectorAll('nav a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + id));
-  draw();
+// Highlight the tab of the section currently on screen.
+function spy() {
+  const views = [...document.querySelectorAll('.view')];
+  const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+  const current = atEnd ? views.at(-1) : views.filter(v => v.getBoundingClientRect().top <= innerHeight / 3).at(-1) || views[0];
+  document.querySelectorAll('nav a').forEach(x => x.toggleAttribute('aria-current', x.hash === '#' + current.id));
 }
-addEventListener('hashchange', route);
+// Let the header scroll away until only the tabs remain at the top.
+const header = document.querySelector('header'), nav = header.querySelector('nav');
+new ResizeObserver(() => header.style.setProperty('--stick', `${nav.offsetHeight - header.offsetHeight}px`)).observe(header);
+addEventListener('scroll', spy, { passive: true });
+addEventListener('resize', spy);
 $('#pdf').onclick = () => print();
 
 fetch('resume.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
   .then(data => {
     render(data);
-    route();
+    draw();
+    // Sections only get their height after rendering, so re-apply a #link.
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    spy();
     const buttons = [...graph.querySelectorAll('button')];
     (buttons.find(b => b.querySelector('.current')) || buttons[0])?.click();
   })

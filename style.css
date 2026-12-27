@@ -33,9 +33,15 @@ pre{padding:16px;overflow-x:auto;max-width:900px;margin:auto}pre em{color:#ff9e9
 #text{max-width:760px;margin:auto}#text h2{font-size:1.15rem;border-bottom:1px solid var(--line);margin:22px 0 8px}
 #text h3{font-size:1rem;margin:10px 0 0}#text h3 span{font-weight:400;color:var(--mute)}#text ul{margin:4px 0;padding-left:18px}
 .print-head{display:none}
+html{scroll-behavior:smooth}
+header{position:sticky;top:var(--stick,0);z-index:2}
+.view{min-height:calc(100vh - 50px);scroll-margin-top:60px;padding-bottom:32px}
+.view+.view{border-top:2px solid var(--panel);padding-top:24px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
  @page{size:A4;margin:15mm}
  header,#pipeline,#jenkinsfile{display:none!important}
+ .view{min-height:0;padding:0;border:0}
  #text{display:block!important;max-width:none}.print-head{display:block}
  main{padding:0}body{font:10.5pt/1.35 Arial,sans-serif;color:#000}a{color:#000;text-decoration:none}
  h2,h3{break-after:avoid}li{break-inside:avoid}
