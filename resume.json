@@ -1,6 +1,6 @@
 {
   "name": "Jose María Carralero Martín",
-  "role": "QA Automation Engineer",
+  "role": "Test Lead",
   "location": "Málaga, Spain",
   "stages": [
     {
@@ -13,9 +13,9 @@
               "title": "About me",
               "cmd": "whoami",
               "out": [
-                "QA Automation Engineer with 7+ years in software testing and development",
-                "Java test automation, API testing and CI/CD",
-                "Experience in IoT, retail, airline and pharmaceutical environments"
+                "Test Lead and QA Automation Engineer with 7+ years driving test strategy, automation, and release quality",
+                "Specialised in Java test automation, API/contract testing, CI/CD enablement, and reducing E2E/regression bottlenecks",
+                "Proven track record across IoT, retail, airline and pharmaceutical environments"
               ]
             },
             {
@@ -24,7 +24,8 @@
               "out": [
                 "jmcarralerom@gmail.com",
                 "https://es.linkedin.com/in/jose-maria-carralero-martin-200099173",
-                "https://github.com/licontre"
+                "https://github.com/licontre",
+                "tlf: +34 656860782"
               ]
             }
           ]
@@ -41,8 +42,8 @@
               "title": "Test automation",
               "cmd": "mvn verify",
               "out": [
-                "Java, JUnit 5, TestNG, Selenium, Serenity",
-                "REST and SOAP API testing with SoapUI, Postman and Cucumber Frameworks"
+                "Java, JUnit 5, TestNG, Selenium, Serenity, Spring Integration Testing, Contract Testing, Comparison Testing",
+                "REST and SOAP API testing with SoapUI, Postman, and Cucumber Frameworks; test management with Xray"
               ]
             }
           ]
@@ -114,9 +115,9 @@
               "current": true,
               "cmd": "promote vodafone --role test-lead",
               "out": [
-                "Define the test strategy and test policy in a modernisation department",
-                "Drive testing activities and manage releases",
-                "Contribute to changing how the company is structured, adopting new tools and workflow frameworks"
+                "Define and govern the test strategy and test policy in a modernisation department to enable CI/CD delivery and reduce dependency on E2E and regression teams",
+                "Establish multi-layered testing standards for new components covering Unit, Spring Integration, Component, Contract, System Integration, Performance, and Comparison testing",
+                "Monitor engineering test execution, enforce traceability and reporting in Xray, and drive organisational adoption of new tools and workflow frameworks"
               ],
               "prose": true
             },
@@ -125,12 +126,12 @@
               "date": "Jan 2023 – Sep 2026",
               "cmd": "deploy vodafone --field iot",
               "out": [
-                "Drove test automation and test strategy for my product area",
-                "Organised the work and test activities of two teams, planning sprints within Agile SAFe",
-                "Increased automated test coverage and removed manual test cases",
-                "Performed component, system integration and isolated performance testing",
-                "Refactored existing tests to reduce duplication and introduced new testing frameworks",
-                "Led the creation of task automation tools that simplified daily operations and improved team efficiency"
+                "Built the test automation foundation for 6 previously untested legacy components by implementing Component Tests and System Integration Tests",
+                "Implemented fucntional test coverage from scratch for new components across Unit, Component, System Integration, and isolated Performance testing",
+                "Drove test automation and strategy for the product area while coordinating testing across two Agile SAFe teams",
+                "Increased automated coverage, retired manual test cases, refactored tests to eliminate duplication, and introduced new testing frameworks",
+                "Led development of task-automation tools that streamlined daily workflows and boosted team productivity",
+                "Doing development to help the Scrum team to deliver fast, aiming for a crossfunctional team"
               ],
               "prose": true
             }
@@ -144,9 +145,9 @@
               "date": "Jun 2022 – Dec 2022",
               "cmd": "mvn test -Dproduct=adidas",
               "out": [
-                "Automated product API tests using Java and Serenity",
-                "Worked with data from multiple providers across AWS, FTP, XML messaging, SAP and e-commerce services",
-                "Built a Java-based Swagger validator that checks third-party API responses against their specification"
+                "Automated product API tests using Java and Serenity during a Salesforce-to-in-house migration requiring cloned APIs with identical fields, formats, and JSON contracts",
+                "Built a Java-based Swagger validator to verify third-party API responses against specifications and safeguard contract compatibility",
+                "Integrated data across multiple providers using AWS, FTP, XML messaging, SAP, and e-commerce services"
               ],
               "prose": true
             }
@@ -162,7 +163,7 @@
               "out": [
                 "Validated and reviewed code and documentation in the Payments team",
                 "Maintained HP ALM test sets, adding and running new tests each release",
-                "Built a tool that automated payments on an external website, reducing the manual test set",
+                "Built an external-website payment automation tool that eliminated around 15% (20 manual test cases out of a 150-test suite)",
                 "Automated REST API calls with Postman",
                 "Reported deliveries and defects to the Delivery Manager"
               ],
@@ -279,6 +280,7 @@
               "title": "licoScripts",
               "cmd": "git clone licoScripts",
               "out": [
+                "JavaScript and Tampermonkey user scripts, including workflow helpers built during my Roche role",
                 "https://github.com/licontre/licoScripts"
               ]
             },
@@ -286,6 +288,7 @@
               "title": "getDiskInfoXlsx",
               "cmd": "git clone getDiskInfoXlsx",
               "out": [
+                "Python script for inspecting and reporting remote filesystems",
                 "https://github.com/licontre/getDiskInfoXlsx"
               ]
             },
