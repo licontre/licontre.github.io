@@ -10,6 +10,7 @@ All resume content lives in `resume.json`. JavaScript reads it on each page load
 - **Pipeline:** graph from Start to End, with parallel branches, SVG connectors, a pulsing current role and expandable console steps
 - **Text Mode:** a plain, ATS-friendly version
 - **Jenkinsfile:** the same data shown as a syntax-highlighted Declarative pipeline
+- One scrolling page: the tabs stay at the top, jump to each section and follow your position
 - **Artifacts (PDF):** prints a clean A4 resume
 
 ## Files
